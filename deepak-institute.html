@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Deepak Institute</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+}
+
+body{
+background:linear-gradient(135deg,#eef2ff,#fdf2f8);
+color:#333;
+}
+
+header{
+background:linear-gradient(135deg,#4f46e5,#9333ea);
+color:white;
+padding:40px 20px;
+text-align:center;
+}
+
+header h1{
+font-size:36px;
+letter-spacing:1px;
+}
+
+header p{
+margin-top:10px;
+font-size:16px;
+opacity:0.95;
+}
+
+nav{
+background:white;
+box-shadow:0 2px 10px rgba(0,0,0,0.08);
+padding:15px;
+position:sticky;
+top:0;
+z-index:1000;
+text-align:center;
+}
+
+nav a{
+margin:0 15px;
+text-decoration:none;
+color:#4f46e5;
+font-weight:600;
+}
+
+section{
+padding:50px 20px;
+max-width:1100px;
+margin:auto;
+}
+
+.card{
+background:white;
+padding:25px;
+border-radius:16px;
+box-shadow:0 10px 25px rgba(0,0,0,0.06);
+margin-bottom:25px;
+}
+
+h2{
+color:#4f46e5;
+margin-bottom:15px;
+}
+
+ul{
+padding-left:20px;
+line-height:1.8;
+}
+
+.gallery{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:15px;
+}
+
+.gallery img{
+width:100%;
+border-radius:12px;
+transition:0.3s;
+cursor:pointer;
+}
+
+.gallery img:hover{
+transform:scale(1.05);
+}
+
+.contact p{
+margin:8px 0;
+}
+
+iframe{
+width:100%;
+border:0;
+border-radius:12px;
+margin-top:15px;
+}
+
+footer{
+background:#111827;
+color:white;
+text-align:center;
+padding:25px;
+margin-top:30px;
+}
+
+.whatsapp{
+position:fixed;
+bottom:20px;
+right:20px;
+background:#25D366;
+color:white;
+padding:14px 18px;
+border-radius:50px;
+font-weight:600;
+text-decoration:none;
+box-shadow:0 6px 15px rgba(0,0,0,0.2);
+}
+
+@media(max-width:600px){
+header h1{
+font-size:26px;
+}
+nav a{
+display:inline-block;
+margin:8px;
+}
+}
+</style>
+</head>
+<body>
+
+<header>
+<h1>DEEPAK INSTITUTE</h1>
+<p>Shaping Bright Minds Today for a Successful Tomorrow</p>
+</header>
+
+<nav>
+<a href="#about">About</a>
+<a href="#classes">Classes</a>
+<a href="#gallery">Gallery</a>
+<a href="#contact">Contact</a>
+</nav>
+
+<section id="about">
+<div class="card">
+<h2>About Deepak Institute</h2>
+<p>
+Deepak Institute is committed to providing quality education in a supportive and student-friendly environment. 
+We focus on building strong conceptual understanding, improving academic performance, and helping students 
+achieve their goals with confidence.
+</p>
+<br>
+<ul>
+<li>Excellent board results for Classes 10th and 12th</li>
+<li>Students selected for IIT and other prestigious institutions</li>
+<li>Topper-producing batches every year</li>
+<li>Child-friendly and motivating environment</li>
+<li>Experienced and supportive teachers</li>
+<li>Regular tests and performance evaluation</li>
+<li>Personal attention to every student</li>
+<li>Strong focus on conceptual clarity</li>
+</ul>
+</div>
+</section>
+
+<section id="classes">
+<div class="card">
+<h2>Classes & Subjects Offered</h2>
+
+<h3>Classes 1st – 10th</h3>
+<p>All Subjects</p>
+
+<br>
+
+<h3>Classes 11th – 12th</h3>
+<ul>
+<li>Chemistry</li>
+<li>Physics</li>
+<li>Biology</li>
+<li>Mathematics</li>
+<li>Accountancy</li>
+<li>Business Studies</li>
+<li>Economics</li>
+<li>Political Science</li>
+<li>History</li>
+<li>Geography</li>
+</ul>
+</div>
+</section>
+
+<section id="gallery">
+<div class="card">
+<h2>Our Classroom Moments</h2>
+<div class="gallery">
+<img src="./class1.jpg" alt="Students">
+<img src="./class2.jpg" alt="Students">
+<img src="./class3.jpg" alt="Students">
+</div>
+</div>
+</section>
+
+<section id="contact">
+<div class="card contact">
+<h2>Contact Information</h2>
+
+<p><strong>Branch 1:</strong><br>
+Street No. 24, Sadh Nagar Part 2, Palam Colony, New Delhi – 110045</p>
+
+<p><strong>Branch 2:</strong><br>
+Street No. 16, Sadh Nagar Part 1, Palam Colony, New Delhi – 110045</p>
+
+<p><strong>Phone:</strong> 8802670330, 9268897276</p>
+<p><strong>Email:</strong> deepaklakhera486@gmail.com</p>
+
+<iframe 
+src="https://www.google.com/maps?q=Sadh%20Nagar%20Palam%20Colony%20New%20Delhi&output=embed" 
+height="300" allowfullscreen="" loading="lazy"></iframe>
+
+</div>
+</section>
+
+<footer>
+<p>© 2026 Deepak Institute. All Rights Reserved.</p>
+</footer>
+
+<a class="whatsapp" href="https://wa.me/918802670330" target="_blank">WhatsApp</a>
+
+</body>
+</html>
